@@ -1,7 +1,15 @@
 function fetchColorScheme(hex, mode) {
     fetch(`https://www.thecolorapi.com/scheme?hex=${hex}&mode=${mode}&count=5`)
         .then((res) => res.json())
-        .then((data) => console.log(data));
+        .then((data) => {
+            const colorsArr = data.colors;
+
+            for (let i = 0; i < colorsArr.length; i++) {
+                const color = colorsArr[i].hex.value;
+                const container = document.getElementById(`container-${i}`);
+                container.style.backgroundColor = color;
+            }
+        });
 }
 
 document.getElementById('generate-scheme-btn').addEventListener('click', () => {

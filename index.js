@@ -8,6 +8,7 @@ function fetchColorScheme(hex, mode) {
                 const color = colorsArr[i].hex.value;
                 const container = document.getElementById(`container-${i}`);
                 container.style.backgroundColor = color;
+                container.innerHTML = `<span class="color-hex-span">${color}</span>`;
             }
         });
 }

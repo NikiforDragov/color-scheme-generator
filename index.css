@@ -48,7 +48,7 @@ main {
 
 .color-hex-span {
     background-color: #1f2937;
-    color: white;
+    color: #d5d4d8;
     width: 100%;
     text-align: center;
     padding: 20px 0;
@@ -59,20 +59,4 @@ main {
     flex-direction: column;
     justify-content: flex-end;
     align-items: center;
-}
-
-#container-0 {
-    background-color: aqua;
-}
-#container-1 {
-    background-color: yellow;
-}
-#container-2 {
-    background-color: yellowgreen;
-}
-#container-3 {
-    background-color: red;
-}
-#container-4 {
-    background-color: goldenrod;
 }
